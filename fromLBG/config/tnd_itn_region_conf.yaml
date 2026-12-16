@@ -1,0 +1,6 @@
+config:
+  location: italynorth
+  location_short: itn
+
+tags:
+  region: itn

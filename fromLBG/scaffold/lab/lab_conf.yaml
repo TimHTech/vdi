@@ -1,0 +1,23 @@
+config:
+  resource_groups:
+    rg_name_keyvault: ${location_short}-${management_group}-${env}-${desktop_type}-${lab_id}-rsg-keyvault
+    rg_name_hosts: ${location_short}-${management_group}-${env}-${desktop_type}-${lab_id}-rsg-hosts
+    rg_name_alerts: ${location_short}-${management_group}-${env}-${desktop_type}-${lab_id}-rsg-alerts
+    rg_name_storage: ${location_short}-${management_group}-${env}-${desktop_type}-${lab_id}-rsg-storage
+    rg_name_des: ${location_short}-${management_group}-${env}-${desktop_type}-${lab_id}-rsg-des
+    rg_name_net: ${location_short}-${management_group}-${env}-${desktop_type}-${lab_id}-rsg-net
+
+  network:
+    address_space: &address_space 10.170.128.0/28
+    nat_sku: StandardV2
+    nat_public_ip_sku: StandardV2
+    nat_gw_name: ${location_short}-${management_group}-${env}-${desktop_type}-${lab_id}-ngw
+    nat_gw_pip_name: ${location_short}-${management_group}-${env}-${desktop_type}-${lab_id}-pip-ngw
+    route_table_name: ${location_short}-${management_group}-${env}-${desktop_type}-${lab_id}-rte
+
+  network_security_group:
+    nsg_name: ${location_short}-${management_group}-${env}-${desktop_type}-${lab_id}-nsg
+
+# Lab specific tags
+tags:
+  CMDB_AppID: AL17611

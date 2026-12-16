@@ -1,0 +1,6 @@
+config:
+  location: uksouth
+  location_short: uks
+
+tags:
+  region: uks

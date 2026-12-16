@@ -1,0 +1,43 @@
+security_rules:
+  allow-inbound-do-udp-subnet:
+    name: allow-inbound-do-udp-subnet
+    priority: 100
+    direction: Inbound
+    access: Allow
+    protocol: Udp
+    source_port_range: "*"
+    source_port_ranges: null
+    destination_port_range: null
+    destination_port_ranges: ["7680", "3544"]
+    source_address_prefix: "${source}"
+    destination_address_prefix: "${destination}"
+
+  allow-inbound-do-tcp-subnet:
+    name: allow-inbound-do-tcp-subnet
+    priority: 120
+    direction: Inbound
+    access: Allow
+    protocol: Tcp
+    source_port_range: "*"
+    destination_port_ranges: ["7680", "3544"]
+    source_address_prefix: "${source}"
+    destination_address_prefix: "${destination}"  
+
+  allow-outbound-dns:
+    name: allow-outbound-dns
+    priority: 100
+    direction: Outbound
+    access: Allow
+    protocol: Udp
+    source_port_range: "*"
+    destination_port_range: "53"
+    source_address_prefix: "${source}"
+    destination_address_prefix: "*"  
+    
+udrs:
+    Routes:
+      name: "my_route_${lab_id}"
+      destinationtype: "rte-${lab_id}"
+      destinationtag: "${lab_id}"
+      next-hopType: "rte-${lab_id}"
+  

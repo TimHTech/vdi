@@ -1,0 +1,7 @@
+config:
+  env: tnd
+  management_group_lab: tim
+  loganalytics: 123456789
+
+tags:
+  environment: tnd

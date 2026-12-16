@@ -1,0 +1,30 @@
+variable "location" {
+  type        = string
+  description = "Name of the Lab Resource Group"
+}
+variable "tags" {
+  type        = string
+  description = "Tags to apply to the resource group"
+}
+variable "ARM_SUBSCRIPTION_ID" {
+  type        = string
+  description = "Subscription"
+  default     = "cc1ccb8d-18a1-4dca-aa5a-54607876c990"
+}
+variable "desktop_type" {
+  type        = string
+  description = "Tags to apply to the resource group"
+}
+variable "lab_id" {
+  type        = string
+  description = "Tags to apply to the resource group"
+}
+variable "address-space" {
+  type        = string
+  description = "Tags to apply to the resource group"
+}
+
+variable "nsg" {
+  type        = string
+  description = "Tags to apply to the resource group"
+}
