@@ -1,0 +1,4 @@
+# Terraform working data and state
+**/.terraform/
+*.tfstate
+*.tfstate.*
