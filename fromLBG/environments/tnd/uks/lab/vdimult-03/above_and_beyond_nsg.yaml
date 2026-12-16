@@ -1,0 +1,21 @@
+security_rules:
+  allow-inbound-do-udp-subnet:
+    name: OVERRIDE-allow-inbound-do-udp-subnet
+    priority: 300
+    direction: Inbound
+    access: Allow
+    protocol: Udp
+    source_port_range: "*"
+    source_port_ranges: null
+    destination_port_range: null
+    destination_port_ranges: ["7680", "3544"]
+    source_address_prefix: ""
+    destination_address_prefix: ""
+    
+udrs:
+    Routes:
+      name: "my_route_${lab_id}"
+      destinationtype: "rte-${lab_id}"
+      destinationtag: "${lab_id}"
+      next-hopType: "rte-${lab_id}"
+  
