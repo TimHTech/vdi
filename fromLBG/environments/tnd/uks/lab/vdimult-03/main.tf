@@ -23,3 +23,15 @@ data "azurerm_client_config" "current" {
     }
   }
 }
+
+provider "azurerm" {
+  features {}
+  // use_cli should be set to false to yield more accurate error messages on auth failure.
+  use_cli              = false
+  // use_oidc must be explicitly set to true when using multiple configurations.
+  use_oidc             = true
+  client_id_file_path  = var.tfc_azure_dynamic_credentials.default.client_id_file_path
+  oidc_token_file_path = var.tfc_azure_dynamic_credentials.default.oidc_token_file_path
+  subscription_id      = "00000000-0000-0000-0000-000000000000"
+  tenant_id            = "10000000-0000-0000-0000-000000000000"
+}
