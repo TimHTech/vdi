@@ -34,3 +34,9 @@ provider "azurerm" {
   subscription_id      = var.ARM_SUBSCRIPTION_ID
   tenant_id            = var.ARM_TENANT_ID
 }
+
+resource "azurerm_resource_group" "rg" {
+  name     = var.rg_name
+  location = var.location
+  tags     = var.tags
+}
