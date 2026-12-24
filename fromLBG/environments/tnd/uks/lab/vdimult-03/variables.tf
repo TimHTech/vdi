@@ -12,6 +12,11 @@ variable "ARM_SUBSCRIPTION_ID" {
   default     = "cc1ccb8d-18a1-4dca-aa5a-54607876c990"
 }
 
+variable "rg_name" {
+  type        = string
+  description = "Tags to apply to the resource group"
+}
+
 
 variable "ARM_TENANT_ID" {
   type        = string
