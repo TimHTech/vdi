@@ -1,4 +1,4 @@
-tags     = "cc1ccb8d-18a1-4dca-aa5a-54607876c990"
+tags     = "cc1ccb8d-18a1-4dca-aa5a-54607876c990A"
 location            = "uksouth"
 desktop_type = "pers"
 lab_id        = "01"
